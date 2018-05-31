@@ -5,7 +5,6 @@
 * bind, listen to button press
 
 ## Plugin structure
-### Done
 * create a central manager
 * create a central array of buttons that can be easily identified and accessed by all functions
 
@@ -14,7 +13,6 @@
 
 # Plugin functions
 ## startScan
-### Done
 * locate buttons and add to central array
 * return new buttons to callback
 ### TODO
@@ -24,19 +22,16 @@
 ## stopScan
 
 ## connect
-### Done
 * connect to a button for mac address
 ### TODO
 * explore options to set password and name button (which makes it unique to that user)
 
 ## disconnect
-### Done
 * remove button for mac address
 ### TODO
 * why doesn't the connection status update?
 
 ## subscribe
-### Done
 * listen to button press
 ### TODO
 * check connection status before subscribing (connection status always returns 2??)
