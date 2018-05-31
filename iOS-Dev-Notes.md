@@ -1,8 +1,16 @@
+# Development
 ## Verified that buttons work
 * import framework
 * basic testing for bleStatus, startScan, stopScan, bind, listen to button press
 
-## Plugin structure
+## Create plugin in development environment
+* https://github.com/seermedical/seer-beacon-tracker 
+
+## Test plugin in seer-app
+* currently the development version of the plugin works in seer-app.
+* now need to update and refine functionality
+
+# Plugin structure
 * central manager
 * central array of buttons that can be easily identified and accessed by all functions
 
