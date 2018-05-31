@@ -39,10 +39,7 @@
 ### Done
 * listen to button press
 ### TODO
-* listen to connection status
+* check connection status before subscribing (connection status always returns 2??)
 
 # Other
 * How does it handle disconnections? out of range?
-
-# TODO
-* test plugin in our app
