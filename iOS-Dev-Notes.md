@@ -8,7 +8,9 @@
 
 ## Test plugin in seer-app
 * currently the development version of the plugin works in seer-app.
-* now need to update and refine functionality
+### TODO
+* update and refine functionality
+* split Device.tsx into two components - ITAG and MTTRACKER based on the name of peripherals. This is going to require a custom scan function that runs bleScan and MTScan (??don't even know if this is possible, maybe we need to alternate the scans) and populates the list with both button types.
 
 # Plugin structure
 * central manager
