@@ -1,37 +1,48 @@
-## Stage 1: Verified that buttons work
+## Verified that buttons work
 * import framework
 * bleStatus
 * startScan, stopScan
 * bind, listen to button press
 
-# TODO
-
-## Stage 2: Plugin structure
-* create a button class
+## Plugin structure
+### Done
+* create a central manager
 * create a central array of buttons that can be easily identified and accessed by all functions
 
-## Stage 3: Add functions
-### startScan
+### TODO
+* create a dictionary of callbacks for listening to connection change (like in ble central)
+
+# Plugin functions
+## startScan
+### Done
 * locate buttons and add to central array
 * return new buttons to callback
-* should include distance (so can connect to closest)
+### TODO
+* return a dictionary (instead of just address) with name, range, battery etc
 * should accept scanTime (and stopScan after elapsed time)
 
-### stopScan
-*  return boolean to callback
+## stopScan
 
-### connect
-* connect to a button
-* INPUT: mac address
+## connect
+### Done
+* connect to a button for mac address
+### TODO
 * explore options to set password and name button (which makes it unique to that user)
 
-### disconnect
-* remove button
-* INPUT: mac address
+## disconnect
+### Done
+* remove button for mac address
+### TODO
+* why doesn't the connection status update?
 
-### subscribe
+## subscribe
+### Done
 * listen to button press
-* 
+### TODO
+* listen to connection status
 
-## Stage 4: Debug
+# Other
 * How does it handle disconnections? out of range?
+
+# TODO
+* test plugin in our app
