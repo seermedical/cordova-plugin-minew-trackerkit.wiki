@@ -23,9 +23,8 @@
 # Plugin functions
 ## startScan(successCallback)
 * locate buttons and add to central array
-* return buttons to callback
+* return buttons (as a dictionary) to callback
 ### TODO
-* return a dictionary (instead of just address) with name, range, battery etc
 * should accept scanTime (and stopScan after elapsed time)
 
 ## stopScan
