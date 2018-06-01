@@ -42,7 +42,6 @@
 ## subscribe(address, onClickCallback)
 * listen to button press
 ### TODO
-* check connection status before subscribing (connection status always returns 2??)
 * make the name more informative i.e. subscribeToClick?
 
 # Other
