@@ -43,6 +43,6 @@ This does not seem to be working at the moment
 
 * Beacon reconnects automatically including on background. Need to test how robust this is.
 
-* Need to work out unbinding / restore factory settings.
+* Need to work out unbinding / restore factory settings
 
-* 
+* [OPTIONAL] working with multiple bound beacons 
