@@ -38,13 +38,13 @@ This does not seem to be working at the moment
 * success - gets called on successful subscribe
 * failure - gets called on disconnection
 
-* after disconnect the beacon tries to reconnect automatically but disconnections kills cordova callbacks.
-
 # Notes / Misc TODO / Testing
 * If the beacon binds to a phone with a specific password the beacon is encrypted and can only be used by that password. The beacon needs to unbind before it can be used again. Explore options to set password and name button (which makes it unique to that user)
 
 * Beacon reconnects automatically including on background. Need to test how robust this is.
 
 * Need to work out unbinding / restore factory settings
+
+* Disconnection kills cordova callbacks for subscribeToStatus. It doesn't kill the callback for subscribeToClick though. We need to set up a dictionary of connection callbacks so we can persist them when the beacon comes back online. I think that is how they do it it ble-central.
 
 * [OPTIONAL] working with multiple bound beacons 
