@@ -1,6 +1,4 @@
-# Development
-
-Create plugin in development environment: https://github.com/seermedical/seer-beacon-tracker
+Plugin development environment: https://github.com/seermedical/seer-beacon-tracker
 
 # Plugin structure
 * central manager
