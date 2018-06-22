@@ -35,8 +35,10 @@ This does not seem to be working at the moment
 
 ## subscribeToStatus(address, success, failure)
 * listen to beacon connection status
-* success - gets called on reconnection
-* failure - gets called on disconnection 
+* success - gets called on successful subscribe
+* failure - gets called on disconnection
+
+* after disconnect the beacon tries to reconnect automatically but disconnections kills cordova callbacks.
 
 # Notes / Misc TODO / Testing
 * If the beacon binds to a phone with a specific password the beacon is encrypted and can only be used by that password. The beacon needs to unbind before it can be used again. Explore options to set password and name button (which makes it unique to that user)
