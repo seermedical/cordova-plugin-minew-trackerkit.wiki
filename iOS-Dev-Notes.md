@@ -1,48 +1,45 @@
 # Development
-## Verified that buttons work
-* import framework
-* basic testing for bleStatus, startScan, stopScan, bind, listen to button press
 
-## Create plugin in development environment
-* https://github.com/seermedical/seer-beacon-tracker 
-
-## Test plugin in seer-app
-* currently the development version of the plugin works in seer-app.
-### TODO
-* Update and refine functionality (i.e. we need to know distinguish itags from beacons).
-* Create a custom scan function that runs bleScan and MTScan (??don't even know if this is possible, maybe we need to alternate the scans) and populates the list with both button types.
-* split Device.tsx into two components - ITAG and BEACON based on some property
+Create plugin in development environment: https://github.com/seermedical/seer-beacon-tracker
 
 # Plugin structure
 * central manager
 * central array of buttons that can be easily identified and accessed by all functions
 
-### TODO
-* create a dictionary of callbacks for listening to connection change (like in ble central)
-
 # Plugin functions
-## startScan(successCallback)
+## startScan(success, failure)
 * locate buttons and add to central array
-* return buttons (as a dictionary) to callback
+* return buttons (as a dictionary) to callbacks
+
 ### TODO
 * should accept scanTime (and stopScan after elapsed time)
 
-## stopScan
+## stopScan(success, failure)
+* stop currently running scan
 
-## connect(address, successCallback)
+## find(address, success, failure)
+* look for previously bound beacon
+
+## connect(address, success, failure)
 * connect to a button for mac address
-### TODO
-* explore options to set password and name button (which makes it unique to that user)
+* success - callback on connection
+* failure - callback if connection fails
 
 ## disconnect(address)
 * remove button for mac address
 ### TODO
-* why doesn't the connection status update?
+This does not seem to be working at the moment
 
-## subscribe(address, onClickCallback)
-* listen to button press
-### TODO
-* make the name more informative i.e. subscribeToClick?
+## subscribeToClick(address, success, failure)
+* listen to beacon click
+* success - gets called every click
+* failure - gets called if it fails to subscribe
 
-# Other
-* How does it handle disconnections? out of range?
+## subscribeToStatus(address, success, failure)
+* listen to beacon connection status
+* success - gets called on reconnection
+* failure - gets called on disconnection 
+
+# Notes / Misc TODO
+* If the beacon binds to a phone with a specific password the beacon is encrypted and can only be used by that password. The beacon needs to unbind before it can be used again.
+* Explore options to set password and name button (which makes it unique to that user)
