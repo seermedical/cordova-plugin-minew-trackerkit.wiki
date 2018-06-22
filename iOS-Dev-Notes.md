@@ -18,6 +18,9 @@ Plugin development environment: https://github.com/seermedical/seer-beacon-track
 ## find(address, success, failure)
 * look for previously bound beacon
 
+### TODO
+This doesn't seem to work at the moment. I can find the tracker and add it to the list but if I try to connect to the tracker it says 'the given tracker doesn't have a peripheral.'
+
 ## connect(address, success, failure)
 * connect to a button for mac address
 * success - callback on connection
