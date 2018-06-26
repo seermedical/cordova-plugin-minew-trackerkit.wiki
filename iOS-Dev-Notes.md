@@ -31,8 +31,8 @@ For now I have overwritten the find function to literally scan and connect to a 
 ## disconnect(address)
 * remove button for mac address
 
-###TODO
-Not working! The button won't disconnect. I have tried unbindTracker, removeTracker and removeAllTracker to no avail. I need to chase this up with Minew
+### TODO
+Not working! The bloody button won't disconnect. I have tried unbindTracker, removeTracker and removeAllTracker to no avail. I need to chase this up with Minew
 
 ## subscribeToClick(address, success, failure)
 * listen to beacon click
