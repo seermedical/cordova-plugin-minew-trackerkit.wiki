@@ -4,6 +4,8 @@ Plugin development environment: https://github.com/seermedical/seer-beacon-track
 * central manager
 * central array of buttons that can be easily identified and accessed by all functions
 
+* permissions - don't start scanning straight away. The user needs to grant location access first.
+
 # Plugin functions
 ## startScan(success, failure)
 * locate buttons and add to central array
