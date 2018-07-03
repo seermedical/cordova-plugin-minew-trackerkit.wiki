@@ -40,7 +40,7 @@ At the moment this works via setting up a new connection listener because the bi
 
 ## subscribeToStatus(address, success, failure)
 * listen to beacon connection status
-* success - gets called on successful subscribe
+* success - gets called on reconnection
 * failure - gets called on disconnection
 
 # Notes / Misc TODO / Testing
