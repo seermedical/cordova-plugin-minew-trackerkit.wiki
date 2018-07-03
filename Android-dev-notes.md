@@ -30,8 +30,9 @@ At the moment this works via setting up a new connection listener because the bi
 * success - callback on connection
 * failure - callback if connection fails
 
-## disconnect(address)
+## disconnect(address, success, failure)
 * remove button for mac address
+* success - called on success (currently only works on android)
 
 ## subscribeToClick(address, success, failure)
 * listen to beacon click
