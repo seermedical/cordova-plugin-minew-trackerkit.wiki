@@ -18,7 +18,12 @@ Plugin development environment: https://github.com/seermedical/seer-beacon-track
 * stop currently running scan
 
 ## find(address, success, failure)
-* look for previously bound beacon
+* look for previously bound beacon address and connect
+* success - callback on connection
+* failure - callback if connection fails
+
+### TODO
+At the moment this works via setting up a new connection listener because the bindVerify callback was unresponsive. It is working as intended but should look into this further.
 
 ## connect(address, success, failure)
 * connect to a button for mac address
